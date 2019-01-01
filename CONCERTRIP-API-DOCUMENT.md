@@ -1,7 +1,5 @@
 Welcome to the Concertrip_Server wiki!
 
-CONCERTRIP API DOCUMENT
-
 BASE URL : 54.180.174.156
 * 캘린더
   * 캘린더 탭 리스트
