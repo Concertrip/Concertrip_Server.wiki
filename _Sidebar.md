@@ -1,0 +1,2 @@
+ * [아티스트 구독,취소](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8-%EA%B5%AC%EB%8F%85,%EC%B7%A8%EC%86%8C)
+  * [이벤트 구독,취소](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B5%AC%EB%8F%85,-%EC%B7%A8%EC%86%8C)
