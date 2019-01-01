@@ -1,6 +1,6 @@
 Welcome to the Concertrip_Server wiki!
 
-BASE URL : 54.180.174.156
+BASE URL : 54.180.174.156:8080
 * 캘린더
   * 캘린더 탭 리스트
   * 캘린더 리스트
