@@ -18,5 +18,5 @@ BASE URL : 54.180.174.156
 * 티켓
   * 내 티켓 리스트
   * 티켓 상세보기
-* 검색
+* [검색](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89)
 
