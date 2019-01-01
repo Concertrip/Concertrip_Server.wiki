@@ -12,7 +12,7 @@ BASE URL : 54.180.174.156
 * 이벤트
   * 이벤트 상세 페이지
 * 장르
-  * [장르 상세 페이지] (https://github.com/Concertrip/Concertrip_Server/wiki/%EC%9E%A5%EB%A5%B4-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80)
+  * [장르 상세 페이지](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%9E%A5%EB%A5%B4-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80)
 * 구독
   * 구독 아티스트 리스트
   * 구독 콘서트 리스트
