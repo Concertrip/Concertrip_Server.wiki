@@ -4,7 +4,7 @@ BASE URL : 54.180.174.156:8080
 * 캘린더
   * [캘린더 탭 리스트](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94-%ED%83%AD-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
   * [캘린더 리스트](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-  * 캘린더 특정 날짜 리스트
+  * [캘린더 특정 날짜 리스트](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94-%ED%8A%B9%EC%A0%95-%EB%82%A0%EC%A7%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 * 아티스트
   * [아티스트 상세 페이지](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80)
 * 이벤트
