@@ -27,4 +27,4 @@ Welcome to the Concertrip_Server API wiki!
   * [티켓 상세보기](https://github.com/Concertrip/Concertrip_Server/wiki/%ED%8B%B0%EC%BC%93-%EC%83%81%EC%84%B8%EC%A0%95%EB%B3%B4)
 * 검색
   * [검색하기(검색어)](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89)
-  * [검색하기(탭)](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0(%ED%83%AD))
+  * [검색하기(탭클릭)](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0(%ED%83%AD))
