@@ -30,3 +30,4 @@ Welcome to the Concertrip_Server API wiki!
   * [검색하기(탭클릭)](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0(%ED%83%AD))
 * 푸시알림
   * [푸시알림](https://github.com/Concertrip/Concertrip_Server/wiki/%ED%91%B8%EC%8B%9C%EC%95%8C%EB%A6%BC)
+  * [알림 리스트](https://github.com/Concertrip/Concertrip_Server/wiki/%EC%95%8C%EB%A6%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
