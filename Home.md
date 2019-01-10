@@ -2,6 +2,7 @@ Welcome to the Concertrip_Server API wiki!
 
 ## BASE URL
 ```
+concertrip.ga:8080
 54.180.174.156:8080
 ```
 
