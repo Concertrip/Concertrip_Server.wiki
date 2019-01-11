@@ -26,7 +26,7 @@ concertrip.ga:8080
 * 티켓
   * [내 티켓 리스트](https://github.com/Concertrip/Concertrip_Server/wiki/%EB%82%B4-%ED%8B%B0%EC%BC%93-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 * 검색
-  * [검색하기(서치바)](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89)
+  * [검색하기(서치바)](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0(%EC%84%9C%EC%B9%98%EB%B0%94))
   * [검색하기(탭클릭)](https://github.com/Concertrip/Concertrip_Server/wiki/%EA%B2%80%EC%83%89%ED%95%98%EA%B8%B0(%ED%83%AD%ED%81%B4%EB%A6%AD))
 * 푸시알림
   * [푸시알림](https://github.com/Concertrip/Concertrip_Server/wiki/%ED%91%B8%EC%8B%9C%EC%95%8C%EB%A6%BC)
